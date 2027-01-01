@@ -1,5 +1,4 @@
-![Developer Banner](Pictures/a_cinematic_dark_futuristic_night_time_developer.png)
-
+![My GitHub Banner](./file_00000000b98091f499cb896b6e47b667.png)
 
 Hello, I'm Shukria Rahimi 👋
 
