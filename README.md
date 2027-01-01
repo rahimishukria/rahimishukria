@@ -1,4 +1,4 @@
-![Developer Banner](./a_cinematic_dark_futuristic_night_time_developer.png)
+![Developer Banner](Pictures/a_cinematic_dark_futuristic_night_time_developer.png)
 
 
 Hello, I'm Shukria Rahimi 👋
@@ -22,10 +22,6 @@ React.js
 Next.js
 Node.js
 Git & GitHub
-PostgreSQL
-Docker
-
-Docker
 
 📌 Featured Projects
 Coming soon! I'm working on practical projects to showcase my development skills.
