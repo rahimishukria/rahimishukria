@@ -2,8 +2,7 @@
 
 Hello, I'm Shukria Rahimi 👋
 
-🚀 Aspiring Full-Stack Developer
-I am passionate about programming, technology, and building modern web applications. I'm continuously learning and improving my development skills through practical projects.
+🚀Learning every day. Building step by step. Growing with every challenge.
 
 👨‍💻 About Me
 🌱 Currently learning Full-Stack Development.
@@ -27,5 +26,5 @@ Coming soon! I'm working on practical projects to showcase my development skills
 
 📫 Connect With Me:
 LinkedIn: 
-GitHub: 
+Portfolio: https://portfolio-nextjs-l70mr9k2y-shukr.vercel.app/
 Email: shukria.tech@gmail.com 
