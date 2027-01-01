@@ -1,30 +1,26 @@
 ![My GitHub Banner](./file_00000000b98091f499cb896b6e47b667.png)
 
-Hello, I'm Shukria Rahimi 👋
+Hello, im Shukria Rahimi 👩‍💻
 
-🚀Learning every day. Building step by step. Growing with every challenge.
+Software Engineering Student | Aspiring Full-Stack Developer
 
-👨‍💻 About Me
-🌱 Currently learning Full-Stack Development.
-💻 Exploring TypeScript, React and Next.js.
-🔍 Interested in building real-world applications.
-🎯 Working toward becoming a professional developer.
-🤝 Open to learning and collaborating on projects.
+Creating, learning, and turning ideas into code.
 
-🛠️ Technologies & Tools
-Currently learning and exploring:
-HTML5 & CSS3
-JavaScript
-TypeScript
-React.js
-Next.js
-Node.js
-Git & GitHub
+⚡ About Me
 
-📌 Featured Projects
-Coming soon! I'm working on practical projects to showcase my development skills.
+- 🌱 Learning Full-Stack Development.
+- 💻 Exploring React, TypeScript & Next.js.
+- 🚀 Building projects and improving every day.
+- 🎯 Focused on becoming a better developer.
 
-📫 Connect With Me:
-LinkedIn: 
-Portfolio: https://portfolio-nextjs-l70mr9k2y-shukr.vercel.app/
-Email: shukria.tech@gmail.com 
+🛠️ Tech Stack
+"HTML" "CSS" "JavaScript" "TypeScript" "React" "Next.js" "Node.js" "Git"
+
+🌐 Find Me
+- "Portfolio" (https://portfolio-nextjs-l70mr9k2y-shukr.vercel.app/)
+- "GitHub" (https://github.com/rahimishukria)
+- "Email" (mailto:shukria.tech@gmail.com)
+---
+<div align="center">Code. Create. Evolve. 💚
+
+</div>
